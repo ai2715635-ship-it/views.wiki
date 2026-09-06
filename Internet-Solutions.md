@@ -1,4 +1,4 @@
-PapularTool is an online web resource available at (url)](https://papulartool.com/).com. The website provides informational content and resources covering different topics. Its pages are organized around individual subjects, allowing visitors to access specific information through direct web links.
+PapularTool is an online web resource available at [papulartool](https://papulartool.com/). The website provides informational content and resources covering different topics. Its pages are organized around individual subjects, allowing visitors to access specific information through direct web links.
 
 The platform can be accessed using standard web browsers on computers, laptops, tablets, and mobile devices. PapularTool brings different types of online resources together under one domain, making it possible for visitors to explore content related to various subjects.
 
